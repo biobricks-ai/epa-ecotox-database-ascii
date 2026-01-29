@@ -1,0 +1,57 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "cas_number",
+      "@type": "cheminf:CHEMINF_000443",
+      "description": "CAS Registry Number",
+      "dataType": "string"
+    },
+    {
+      "name": "chemical_name",
+      "@type": "schema:name",
+      "description": "Name of the chemical",
+      "dataType": "string"
+    },
+    {
+      "name": "dtxsid",
+      "@type": "cheminf:CHEMINF_000477",
+      "description": "DSSTox Substance ID",
+      "dataType": "string"
+    },
+    {
+      "name": "common_name",
+      "@type": "schema:name",
+      "description": "Common name of the species",
+      "dataType": "string"
+    },
+    {
+      "name": "latin_name",
+      "@type": "schema:name",
+      "description": "Scientific name of the species",
+      "dataType": "string"
+    },
+    {
+      "name": "conc1_mean",
+      "@type": "schema:QuantitativeValue",
+      "description": "Mean concentration",
+      "dataType": "string"
+    },
+    {
+      "name": "endpoint",
+      "@type": "schema:propertyID",
+      "description": "Endpoint measured",
+      "dataType": "string"
+    },
+    {
+      "name": "effect",
+      "@type": "schema:propertyID",
+      "description": "Effect measured",
+      "dataType": "string"
+    }
+  ]
+}

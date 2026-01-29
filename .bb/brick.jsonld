@@ -1,0 +1,23 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "epa-ecotox-database-ascii",
+  "description": "The ECOTOXicology Knowledgebase (ECOTOX) is a curated database of single chemical toxicity data for aquatic and terrestrial species.",
+  "keywords": ["toxicology", "chemistry", "environment", "aquatic", "terrestrial"],
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {"@type": "Organization", "name": "BioBricks.ai"},
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }]
+}

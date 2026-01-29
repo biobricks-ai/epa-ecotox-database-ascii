@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "ECOTOX ASCII Download",
+  "url": "https://gaftp.epa.gov/ecotox/ecotox_ascii_12_11_2025.zip",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "US EPA",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "citation": "U.S. EPA. ECOTOXicology Knowledgebase. https://www.epa.gov/ecotox"
+}
